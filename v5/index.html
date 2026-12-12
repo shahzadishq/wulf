@@ -55,10 +55,10 @@ body.ready .ld .p1{transform:translateY(-101%)}body.ready .ld .p2{transform:tran
 .hdr.hide{transform:translateY(-120%)}
 .hdr.sh{box-shadow:0 16px 40px -24px rgba(14,17,22,.35)}
 .logo img{height:40px;width:auto}
-.hnav{display:flex;gap:4px;margin-left:auto}
+.hnav{display:flex;gap:2px;margin-left:auto}
 .hnav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 16px;border-radius:40px;transition:background .3s}
 .hnav a:hover{background:rgba(14,17,22,.06)}
-.htel{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;padding:0 6px;white-space:nowrap}
+.htel{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;padding:0 6px;white-space:nowrap;flex:none}
 .htel span{width:44px;height:44px;border-radius:50%;background:var(--blush);color:var(--red);display:grid;place-items:center}
 .mb{display:flex;align-items:center;gap:12px;height:50px;padding:0 8px 0 20px;border-radius:40px;border:0;background:var(--ink);color:#fff;font:600 15px "Inter Tight",sans-serif;cursor:pointer}
 .mb i{position:relative;width:34px;height:34px;border-radius:50%;background:var(--red)}
@@ -288,6 +288,7 @@ footer{background:var(--ink);color:#a3a9b2;overflow:hidden}
 .totop circle{fill:none;stroke-width:3}.totop .tb{stroke:rgba(14,17,22,.1)}.totop .tf{stroke:var(--red);stroke-dasharray:207.3;stroke-dashoffset:207.3;stroke-linecap:round}
 .mbar{display:none}
 
+@media(max-width:1280px){.htel span+span{display:none}}
 @media(max-width:1100px){
  .hnav{display:none}.htel span+span{display:none}.htel{margin-left:auto}
  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
