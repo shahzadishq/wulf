@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=202611251211">
-  <script>document.documentElement.classList.add('js');try{var s=localStorage.getItem('wulf-size');if(s)document.documentElement.setAttribute('data-size',s)}catch(e){}</script>
+  <link rel="stylesheet" href="css/styles.css?v=202612131500">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -42,12 +42,6 @@
         <li><span>Magdeburg</span><a href="tel:+4939173746100">0391 737 461 00</a></li>
         <li><span>Stendal</span><a href="tel:+4939312527222">03931 252 72 22</a></li>
       </ul>
-      <div class="textsize" role="group" aria-label="Schriftgröße">
-        <span id="ts-label">Schrift</span>
-        <button type="button" data-size="1" aria-pressed="true" aria-describedby="ts-label" aria-label="Normale Schrift">A</button>
-        <button type="button" data-size="2" aria-pressed="false" aria-describedby="ts-label" aria-label="Große Schrift" class="ts-lg">A</button>
-        <button type="button" data-size="3" aria-pressed="false" aria-describedby="ts-label" aria-label="Sehr große Schrift" class="ts-xl">A</button>
-      </div>
     </div>
   </div>
 
@@ -157,8 +151,12 @@
   <footer class="footer">
     <div class="wrap footer__top">
       <div>
-        <p class="footer__brand">Rechtsanwälte<br>Wulf &amp; Collegen</p>
+        <a class="footer__logo" href="index.html" aria-label="Wulf &amp; Collegen, zur Startseite"><img src="https://kanzlei-wulf.de/wp-content/uploads/2022/05/Logo_ohne_Rand.webp" alt="Wulf &amp; Collegen" width="614" height="219" loading="lazy"></a>
         <p>Klar beraten. Vorausschauend begleitet. Mitglied im internationalen Kanzleinetzwerk Avolink.</p>
+        <ul class="fcontact footer__reach">
+          <li><svg><use href="#i-mail"/></svg><a href="mailto:info@kanzlei-wulf.de">info@kanzlei-wulf.de</a></li>
+          <li><svg><use href="#i-clock"/></svg><span>Mo–Fr, 8 bis 20 Uhr</span></li>
+        </ul>
       </div>
       <div>
         <h2>Kanzlei Magdeburg</h2>
@@ -177,8 +175,6 @@
       <div>
         <h2>Service</h2>
         <ul>
-          <li class="fcontact__mail"><svg><use href="#i-mail"/></svg><a href="mailto:info@kanzlei-wulf.de">info@kanzlei-wulf.de</a></li>
-          <li class="fcontact__mail"><svg><use href="#i-clock"/></svg><span>Mo–Fr, 8 bis 20 Uhr</span></li>
           <li><a href="https://kanzlei-wulf.de/webakte/">WebAkte</a></li>
           <li><a href="https://kanzlei-wulf.de/news/">Ratgeber und News</a></li>
           <li><a href="https://kanzlei-wulf.de/podcast/">Podcast</a></li>
@@ -200,6 +196,6 @@
     <a href="tel:+4939312527222"><span>Stendal</span><strong>Anrufen</strong></a>
   </div>
 
-  <script src="js/main.js?v=202611251211"></script>
+  <script src="js/main.js?v=202612131500"></script>
 </body>
 </html>
