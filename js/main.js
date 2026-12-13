@@ -3,15 +3,8 @@
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Schriftgröße (wird gemerkt) ---------- */
-  var sizeBtns = document.querySelectorAll('.textsize button');
-  function setSize(n) {
-    root.setAttribute('data-size', n);
-    sizeBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.size === n)); });
-    try { localStorage.setItem('wulf-size', n); } catch (e) {}
-  }
-  sizeBtns.forEach(function (b) { b.addEventListener('click', function () { setSize(b.dataset.size); }); });
-  setSize(root.getAttribute('data-size') || '1');
+  root.removeAttribute('data-size');
+  try { localStorage.removeItem('wulf-size'); } catch (e) {}
 
   /* ---------- Header: wird beim Scrollen fest ---------- */
   var header = document.querySelector('.header');
