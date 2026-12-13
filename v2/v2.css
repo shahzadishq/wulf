@@ -409,3 +409,10 @@ a.clist__v:hover { color: var(--blush); text-decoration: underline; }
   .fab svg { width: 1.2rem; height: 1.2rem; }
 }
 .logo.no-img img { display: none; }
+
+/* Abstand unter den Rechtsgebiet-Karten */
+@media (min-width: 901px) {
+  .hscroll__pin { padding-bottom: clamp(2.5rem, 7vh, 5rem); }
+  .hscroll__head { margin-bottom: clamp(1.5rem, 3.5vh, 3rem); }
+  .area { min-height: clamp(19rem, 44vh, 28rem); }
+}
